@@ -1,12 +1,13 @@
 # aflock-ai Homebrew tap
 
-Homebrew formulae for [`cilock`](https://cilock.dev) and `jctl`.
+Homebrew formulae for [`cilock`](https://cilock.dev), [`cdlock`](https://cdlock.dev) and `jctl`.
 
 ## Install
 
 ```sh
 brew install aflock-ai/tap/cilock      # pipeline observer / supply-chain evidence collector (Apache-2.0)
 brew install aflock-ai/tap/jctl        # TestifySec Judge platform CLI (proprietary)
+brew install aflock-ai/tap/cdlock      # secure-by-default CD checks for GitHub Actions (Apache-2.0)
 ```
 
 Or:
@@ -15,6 +16,7 @@ Or:
 brew tap aflock-ai/tap
 brew install cilock
 brew install jctl
+brew install cdlock
 ```
 
 Upgrade with `brew upgrade cilock` / `brew upgrade jctl`.
@@ -22,7 +24,8 @@ Upgrade with `brew upgrade cilock` / `brew upgrade jctl`.
 ## What you get
 
 Prebuilt binaries for macOS (Intel + Apple Silicon) and Linux (x86_64 + arm64),
-pulled from <https://cilock.dev> (Cloudflare R2). Homebrew pins each download by
+pulled from <https://cilock.dev> (Cloudflare R2), and for cdlock from its GitHub
+releases. Homebrew pins each download by
 SHA-256, so the tap commit is the trust anchor for the install.
 
 `cilock` is open source (Apache-2.0); `jctl` is TestifySec proprietary software,
